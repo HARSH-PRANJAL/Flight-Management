@@ -1,7 +1,7 @@
-//
-//  Untitled.swift
-//  Flight Management
-//
-//  Created by Harsh Pranjal on 16/12/25.
-//
-
+protocol TransactionRepo{
+    func get(id: Int) -> Transaction?
+    func getAll() -> [Transaction]
+    func save(transaction: Transaction) -> Int?
+    func delete(id: Int) -> Bool
+    func update(transaction: Transaction) -> Bool
+}

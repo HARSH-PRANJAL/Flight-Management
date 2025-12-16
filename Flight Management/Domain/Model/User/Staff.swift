@@ -7,7 +7,7 @@
 
 import Foundation
 
-struct Pilot: User{
+struct Staff: User{
     let id: Int
     let dob: Date?
     var fullName: String
@@ -18,11 +18,22 @@ struct Pilot: User{
     var gender: String
     var idProof: String?
     var nationality: String
+    var status: Status = .active
     
     let joinedOn: Date = Date()
-    let resigendOn: Date?
+    var resigendOn: Date?{
+        willSet {
+            if newValue != nil{
+                self.status = .inactive
+            }
+        }
+    }
+    
+    var reportingTo: Int?
+    var staffRole: StaffRole = .traineePilot
+    var isOnLeave: Bool = false
+    var isOnGroundDuty: Bool = false
+    var isGrounded: Bool = false
     var totalFlights: Int = 0
     var totalFlightHours: Int = 0
-    var desgination: String = "Trainee Pilot"
-    var reportingTo: Int?
 }
