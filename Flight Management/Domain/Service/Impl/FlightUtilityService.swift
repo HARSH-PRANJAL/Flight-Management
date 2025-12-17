@@ -1,11 +1,3 @@
-//
-//  FlightUtilityService.swift
-//  Flight Management
-//
-//  Created by Harsh Pranjal on 16/12/25.
-//
-
-
 struct FlightUtilityService: FlightUtilityOperations {
     let manitenanceRepo: MaintenanceRepo
     let flightRepo: FlightRepo
@@ -14,7 +6,7 @@ struct FlightUtilityService: FlightUtilityOperations {
         return false
     }
     
-    func checkInPassenger(for flight: Flight, passenger: Traveller) -> Bool{
+    func checkInPassenger(for flight: Flight, passenger: Passenger) -> Bool{
         return false
     }
     

@@ -1,10 +1,3 @@
-//
-//  FlightSchedulingService.swift
-//  Flight Management
-//
-//  Created by Harsh Pranjal on 16/12/25.
-//
-
 struct FlightSchedulingService: FlightSchedulingOperations {
     let flightRpeo: FlightRepo
     let flightCrewRepo: FlightCrewRepo
